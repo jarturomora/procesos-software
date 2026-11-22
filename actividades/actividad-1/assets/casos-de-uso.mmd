@@ -1,0 +1,42 @@
+%% Puedes editar y visualizar este diagrama en https://mermaid.live/
+usecase-beta
+direction LR
+accTitle: Casos de uso del sistema de consulta de carburantes
+accDescr {
+  El usuario consulta estaciones en lista o mapa, puede filtrar los resultados,
+  abrir el detalle de una estación y localizar las estaciones cercanas.
+  Las consultas recuperan y validan precios procedentes de la fuente oficial.
+}
+
+actor Usuario("Usuario")
+actor Fuente("Fuente oficial de datos")
+actor Mapas("Proveedor cartográfico")
+actor Geo("Servicio de geolocalización")
+
+systemBoundary Sistema["Sistema de consulta de precios de carburantes"]
+  CU01("CU-01 Consultar precios en lista")
+  CU02("CU-02 Consultar precios en mapa")
+  CU03("CU-03 Recuperar precios oficiales")
+  CU04("CU-04 Validar datos recibidos")
+  CU05("CU-05 Aplicar búsqueda y filtros")
+  CU06("CU-06 Consultar detalle de estación")
+  CU07("CU-07 Localizar estaciones cercanas")
+end
+
+Usuario -- CU01
+Usuario -- CU02
+Usuario -- CU05
+Usuario -- CU06
+Usuario -- CU07
+Fuente -- CU03
+Mapas -- CU02
+Geo -- CU07
+
+CU01 ..> : include CU03
+CU02 ..> : include CU03
+CU03 ..> : include CU04
+CU05 ..> : extend CU01
+CU05 ..> : extend CU02
+CU06 ..> : extend CU01
+CU06 ..> : extend CU02
+CU07 ..> : extend CU02
