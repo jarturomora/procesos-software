@@ -8,11 +8,14 @@ Este material está disponible libremente, bajo la responsabilidad exclusiva de 
 
 ## Contenido
 
-* [Casos de uso y definición de requisitos](casos-de-uso/README.md)
+* [Ejemplos de casos de uso y definición de requisitos](casos-de-uso/README.md)
+
+* [Solución de actividad 1](actividades\actividad-1\README.md)
 
 ## Herramientas
 
 ### Diagramas UML
 
 * [PlantText](https://www.planttext.com/)
+* [Mermaid Live](https://mermaid.live/)
 * [Visual Paradigm Online](https://online.visual-paradigm.com/es/diagrams/solutions/free-visual-paradigm-online/)
