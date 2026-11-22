@@ -34,11 +34,9 @@ Se considera **usuario** a cualquier persona que accede al servicio; no necesita
 
 ## 4. Diagrama de casos de uso
 
-El diagrama utiliza el [soporte nativo para casos de uso disponible desde Mermaid 12.0.0](https://mermaid.js.org/syntax/usecase.html). Esta notación todavía se identifica mediante la palabra clave `usecase-beta`; por ello, un visor basado en una versión anterior de Mermaid puede mostrar el código sin renderizarlo.
-
 ![Diagrama de casos de uso](assets/casos-de-uso-actividad-1.png)
 
-Las flechas `include` apuntan al comportamiento reutilizado: toda consulta necesita recuperar precios y todo conjunto recuperado debe validarse. Las flechas `extend` parten del comportamiento opcional y apuntan al caso base: filtrar, abrir un detalle o usar la ubicación no es obligatorio para completar una consulta.
+El diagrama se ha creado [Mermaid](https://mermaid.live/) utilizando el [soporte nativo para casos de uso disponible desde Mermaid 12.0.0](https://mermaid.js.org/syntax/usecase.html). Esta notación todavía se identifica mediante la palabra clave `usecase-beta`; por ello, un visor basado en una versión anterior de Mermaid puede mostrar el código sin renderizarlo. El código Mermaid está disponible en [este fichero](assets/casos-de-uso.mmd).
 
 ## 5. Trazabilidad entre requisitos y casos de uso
 
