@@ -15,7 +15,7 @@ Las soluciones presentadas son ejemplos realizados por el autor del repositorio 
 
 ## Curso 2026 - 2027
 
-* [Sistema de Gestión de un Parque de Especies Prehistóricas](curso-26-27/gestion-parque-jurasico/README.md)
+* [Sistema de Gestión de un Parque de Especies Prehistóricas 🤔](curso-26-27/gestion-parque-jurasico/README.md)
 
 ## Curso 2025 - 2026
 
