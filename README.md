@@ -10,7 +10,7 @@ Este material está disponible libremente, bajo la responsabilidad exclusiva de 
 
 * [Ejemplos de casos de uso y definición de requisitos](casos-de-uso/README.md)
 
-* [Solución de actividad 1](actividades\actividad-1\README.md)
+* [Solución de actividad 1](actividades/actividad-1/README.md)
 
 ## Herramientas
 
