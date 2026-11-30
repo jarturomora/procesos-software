@@ -13,14 +13,18 @@ Los casos se presentan organizados por el curso académico donde se han trabajad
 
 Las soluciones presentadas son ejemplos realizados por el autor del repositorio para ilustrar una posible respuesta.
 
+## Curso 2026 - 2027
+
+* [Sistema de Gestión de un Parque de Especies Prehistóricas](curso-26-27/gestion-parque-jurasico/README.md)
+
 ## Curso 2025 - 2026
 
-* [Plataforma de Gestión de Reservas de Actividades Deportivas ✅](gestion-reservas/README.md)
+* [Plataforma de Gestión de Reservas de Actividades Deportivas ✅](curso-25-26/gestion-reservas/README.md)
 
-* [Sistema de Gestión de Solicitudes de Becas Universitarias ✅](gestion-becas/README.md)
+* [Sistema de Gestión de Solicitudes de Becas Universitarias ✅](curso-25-26/gestion-becas/README.md)
 
-* [Sistema de Gestión de Solicitudes de Mantenimiento de Infraestructuras ✅](gestion-mantenimiento/README.md)
+* [Sistema de Gestión de Solicitudes de Mantenimiento de Infraestructuras ✅](curso-25-26/gestion-mantenimiento/README.md)
 
-* [Sistema de Gestión de Viviendas Turísticas ✅](gestion-viviendas-turisticas/README.md)
+* [Sistema de Gestión de Viviendas Turísticas ✅](curso-25-26/gestion-viviendas-turisticas/README.md)
 
-* [Plataforma de Gestión de Competiciones Deportivas Amateur ✅](gestion-competiciones/README.md)
+* [Plataforma de Gestión de Competiciones Deportivas Amateur ✅](curso-25-26/gestion-competiciones/README.md)
